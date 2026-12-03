@@ -1,0 +1,5 @@
+# AI-generated (Claude Opus 5.5 (Anthropic))
+torch
+torchvision
+numpy
+matplotlib
